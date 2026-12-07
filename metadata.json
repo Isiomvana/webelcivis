@@ -1,0 +1,8 @@
+{
+  "name": "ELCIVIS Child Development & Learning Support",
+  "description": "Individualized special education, developmental coaching, and learning support for children with Autism, ADHD, and intellectual disabilities in Ibadan, Nigeria (BN 9908998).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
